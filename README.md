@@ -22,6 +22,33 @@
 
 ---
 
+## Explore KOPI products
+
+<table>
+<tr>
+<td width="170" align="center"><a href="https://talk.kopiagent.ai/"><img src="docs/images/kopi-talk-en.webp" width="144" alt="KOPI Talk translated call invitation"></a></td>
+<td valign="middle">
+
+### [KOPI Talk · Phone conversations and live translation](https://talk.kopiagent.ai/)
+
+Request a friendly call from KOPI, or invite a friend or family member to a translated call.
+
+For example, you can speak English while your friend speaks Mandarin. AI interprets each sentence so you can both use the language you know best.
+
+[See how translation works](https://talk.kopiagent.ai/#translated) · [Request a call](https://talk.kopiagent.ai/me)
+
+</td>
+</tr>
+</table>
+
+| More products | What you can do |
+| --- | --- |
+| [KOPI Studio](https://studio.kopiagent.ai/) | Choose a template and directing style, then turn a prompt or photo into a short video. |
+| [VoiceStudio Pro](https://voice.kopiagent.ai/) | Preview voices and turn a script into narration for a lesson or video. |
+| KOPI EDU (in development) | Explore interactive lessons in English and Chinese with AI teachers and discussion partners. |
+
+## How KOPI AI AGENT works
+
 It creates skills from experience, improves them during use, persists knowledge across sessions, and builds a deepening model of who you are. Talk to it from Telegram while it works on a cloud VM — no laptop tethering.
 
 Use any model you want — **KOPI Proxy**, OpenRouter, OpenAI, or your own endpoint. Switch with `kopi model` — no code changes, no lock-in. New installs get **5 million tokens** auto-provisioned.

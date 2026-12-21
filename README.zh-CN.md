@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Kopi Agent" width="100%">
+  <img src="assets/kopi-ai-agent-logo.jpg" alt="KOPI AI AGENT" width="200">
 </p>
 
-# Kopi Agent ☤
+# ☕ KOPI AI AGENT
 
 <p align="center">
   <a href="https://kopi-agent.nousresearch.com/docs/"><img src="https://img.shields.io/badge/Docs-kopi--agent.nousresearch.com-FFD700?style=for-the-badge" alt="Documentation"></a>
@@ -12,6 +12,33 @@
   <a href="README.md"><img src="https://img.shields.io/badge/Lang-English-lightgrey?style=for-the-badge" alt="English"></a>
   <a href="README.ur-pk.md"><img src="https://img.shields.io/badge/Lang-اردو-green?style=for-the-badge" alt="اردو"></a>
 </p>
+
+## KOPI 产品动态
+
+<table>
+<tr>
+<td width="170" align="center"><a href="https://talk.kopiagent.ai/"><img src="docs/images/kopi-talk-zh.webp" width="144" alt="KOPI Talk 双语通话邀请界面"></a></td>
+<td valign="middle">
+
+### [KOPI Talk · 陪伴电话与双语通话](https://talk.kopiagent.ai/)
+
+想找人聊几句时，点击呼叫按钮，KOPI 就会给你打电话。也可以邀请说不同语言的家人或朋友加入双语通话。
+
+例如，你说中文，对方说英语。双方用自己熟悉的语言交流，AI 逐句翻译。
+
+[了解双语通话](https://talk.kopiagent.ai/#translated) · [发起通话](https://talk.kopiagent.ai/me)
+
+</td>
+</tr>
+</table>
+
+| 更多产品 | 使用场景 |
+| --- | --- |
+| [KOPI Studio](https://studio.kopiagent.ai/) | 选择视频模板和导演风格，输入一句话或上传一张图片，生成 AI 短片。 |
+| [VoiceStudio Pro](https://voice.kopiagent.ai/) | 试听不同音色，把文稿转换成课程旁白或视频配音。 |
+| KOPI 教育（开发中） | 以中英文互动课堂为重点，探索由多个 AI 角色参与授课与讨论。 |
+
+## KOPI AI AGENT 技术概览
 
 **由 [Nous Research](https://nousresearch.com) 构建的自进化 AI 代理。** 它是唯一内置学习闭环的智能代理——从经验中创建技能，在使用中改进技能，主动持久化知识，搜索过往对话，并在跨会话中逐步构建对你的深度理解。可以在 $5 的 VPS 上运行，也可以在 GPU 集群上运行，或者使用几乎零成本的 Serverless 基础设施。它不绑定你的笔记本——你可以在 Telegram 上与它对话，而它在云端 VM 上工作。
 
